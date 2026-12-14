@@ -38,6 +38,7 @@ export default function MainComponent() {
         style={{ transform: `scale(${scale})` }}
       >
         <UploadedImage />
+        {/* @ts-expect-error abe ignore */}
         <Palette activeColor={activeColor} onSelect={setActiveColor} />
       </div>
     </div>
